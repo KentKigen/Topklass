@@ -2,7 +2,7 @@ import { Link } from "react-router";
 import { Button } from "../components/ui/Button";
 import { ImagePlaceholder } from "../components/ui/ImagePlaceholder";
 import { ImageWithFallback } from "../components/ui/ImageWithFallback";
-import { Play, Calendar, MapPin, Radio as RadioIcon, ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
+import { Play, Calendar, MapPin, Radio as RadioIcon, ArrowRight } from "lucide-react";
 import { motion as Motion } from "motion/react";
 import { useRef } from "react";
 import Slider from "react-slick";
@@ -12,32 +12,6 @@ import "slick-carousel/slick/slick-theme.css";
 
 // @ts-ignore - The image exists in the local filesystem as uploaded by the user
 import heroBg from "../../imports/IMG_3123.JPG";
-
-const CustomPrevArrow = (props: any) => {
-  const { onClick } = props;
-  return (
-    <button
-      className="absolute left-2 md:-left-6 top-1/2 -translate-y-1/2 z-10 w-10 h-10 md:w-12 md:h-12 bg-white/5 hover:bg-white/20 backdrop-blur-md border border-white/10 rounded-full flex items-center justify-center text-white transition-all shadow-lg"
-      onClick={onClick}
-      aria-label="Previous"
-    >
-      <ChevronLeft className="w-6 h-6 md:w-8 md:h-8" />
-    </button>
-  );
-};
-
-const CustomNextArrow = (props: any) => {
-  const { onClick } = props;
-  return (
-    <button
-      className="absolute right-2 md:-right-6 top-1/2 -translate-y-1/2 z-10 w-10 h-10 md:w-12 md:h-12 bg-white/5 hover:bg-white/20 backdrop-blur-md border border-white/10 rounded-full flex items-center justify-center text-white transition-all shadow-lg"
-      onClick={onClick}
-      aria-label="Next"
-    >
-      <ChevronRight className="w-6 h-6 md:w-8 md:h-8" />
-    </button>
-  );
-};
 
 const releases = [
   { id: 13, title: "Mura - Ngithathiwe (Reworked)", src: "/assets/releases/ngithathiwe.jpg", link: "https://open.spotify.com/album/1EnaLjhxwGHmDDyNCnn9ZH?si=bSPNFpz5TKuadPCYTmPeKw" },
@@ -61,17 +35,17 @@ export function Home() {
   const slickSettingsDesktop = {
     dots: false,
     infinite: true,
-    speed: 700,
+    speed: 5000,
     slidesToShow: 3,
     slidesToScroll: 1,
-    arrows: true,
-    prevArrow: <CustomPrevArrow />,
-    nextArrow: <CustomNextArrow />,
+    arrows: false,
     autoplay: true,
-    autoplaySpeed: 1500,
-    cssEase: "cubic-bezier(0.42, 0, 0.58, 1)",
+    autoplaySpeed: 0,
+    cssEase: "linear",
+    pauseOnHover: true,
+    swipeToSlide: true,
     responsive: [
-      { breakpoint: 1024, settings: { slidesToShow: 3, arrows: true } },
+      { breakpoint: 1024, settings: { slidesToShow: 3, arrows: false } },
     ]
   };
 
@@ -110,7 +84,7 @@ export function Home() {
               className="flex flex-col font-heading font-black tracking-tighter text-white uppercase drop-shadow-2xl mb-14 md:mb-4"
               style={{ fontSize: "clamp(2.5rem, 12vw + 1rem, 8rem)", lineHeight: 0.85 }}
             >
-              <span className="overflow-hidden inline-block pb-2 -mb-2">
+              <span className="overflow-hidden inline-block pb-2 -mb-2 px-2 -mx-2">
                 <Motion.span
                   className="block text-center"
                   initial={{ y: "110%" }}
@@ -118,7 +92,7 @@ export function Home() {
                   transition={{ duration: 1, ease: [0.16, 1.0, 0.3, 1.0] }}
                 >TopKlass</Motion.span>
               </span>
-              <span className="overflow-hidden inline-block pb-2 -mb-2">
+              <span className="overflow-hidden inline-block pb-2 -mb-2 px-2 -mx-2">
                 <Motion.span
                   className="block text-brand-mustard text-center"
                   initial={{ y: "110%" }}
