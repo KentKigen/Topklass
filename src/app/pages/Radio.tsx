@@ -49,8 +49,8 @@ export function Radio() {
             {/* Video Container - clean 16:9 aspect ratio */}
             <div className="aspect-video relative bg-brand-black overflow-hidden">
               <iframe 
-                src="https://www.youtube.com/embed/C96afQY6Oc0?autoplay=0" 
-                title="Radio Topklass 001 with Mura"
+                src="https://www.youtube.com/embed/vP0rHYgV_jE?autoplay=0" 
+                title="MURA | CBDEEP AFROHOUSE MIX"
                 className="absolute inset-0 w-full h-full border-0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
                 allowFullScreen
@@ -74,7 +74,7 @@ export function Radio() {
               </div>
 
               <h2 className="text-2xl md:text-4xl font-heading font-black text-white uppercase tracking-tighter mb-3 leading-tight">
-                Radio Topklass 001 with Mura
+                MURA | CBDEEP AFROHOUSE MIX
               </h2>
               <p className="text-sm md:text-base text-white/70 font-sans leading-relaxed max-w-3xl">
                 Mura takes us on a journey through some of the best Afrohouse & 3-Step jams from the continent to the world.
@@ -102,7 +102,7 @@ export function Radio() {
               </a>
 
               {/* YouTube Card */}
-              <a href="https://www.youtube.com/watch?v=C96afQY6Oc0&list=RDC96afQY6Oc0&start_radio=1" target="_blank" rel="noopener noreferrer" className="group flex items-center gap-4 p-6 bg-[#121212] border border-white/5 hover:border-[#FF0000]/50 rounded-xl transition-colors focus:outline-none focus:ring-2 focus:ring-[#FF0000]">
+              <a href="https://youtu.be/vP0rHYgV_jE" target="_blank" rel="noopener noreferrer" className="group flex items-center gap-4 p-6 bg-[#121212] border border-white/5 hover:border-[#FF0000]/50 rounded-xl transition-colors focus:outline-none focus:ring-2 focus:ring-[#FF0000]">
                 <div className="w-14 h-14 bg-[#FF0000]/10 rounded-full flex items-center justify-center flex-shrink-0 group-hover:bg-[#FF0000]/20 transition-colors">
                   <YoutubeIcon className="w-8 h-8 text-[#FF0000]" />
                 </div>
@@ -124,15 +124,15 @@ export function Radio() {
             <h3 className="text-xl font-heading font-black text-white uppercase tracking-tight mb-4 flex items-center gap-2">
               <Disc className="w-5 h-5 text-brand-mustard" /> Latest Release
             </h3>
-            <a href="#" target="_blank" rel="noopener noreferrer" className="block outline-none">
+            <a href="https://open.spotify.com/album/1EnaLjhxwGHmDDyNCnn9ZH?si=bSPNFpz5TKuadPCYTmPeKw" target="_blank" rel="noopener noreferrer" className="block outline-none">
               <div className="relative aspect-square rounded-lg overflow-hidden mb-4 border border-white/10 shadow-xl">
-                <img src="/assets/releases/balenciaga.jpg" alt="Balenciaga Artwork" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                <img src="/assets/releases/ngithathiwe.jpg" alt="Ngithathiwe Artwork" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
                 <div className="absolute inset-0 bg-brand-mustard/0 group-hover:bg-brand-mustard/10 transition-colors" />
               </div>
               <h4 className="text-white font-heading font-bold uppercase tracking-tight group-hover:text-brand-mustard transition-colors leading-tight mb-1">
-                Balenciaga
+                Ngithathiwe (Reworked)
               </h4>
-              <p className="text-white/50 text-xs font-sans uppercase tracking-[0.2em]">Mura, Big Nyagz, Ayrosh</p>
+              <p className="text-white/50 text-xs font-sans uppercase tracking-[0.2em]">Mura</p>
             </a>
           </div>
 

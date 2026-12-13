@@ -3,6 +3,18 @@ import { Play, Disc } from "lucide-react";
 
 const releases = [
   { 
+    id: 13, 
+    title: "Mura - Ngithathiwe (Reworked)", 
+    src: "/assets/releases/ngithathiwe.jpg", 
+    stream: "https://open.spotify.com/album/1EnaLjhxwGHmDDyNCnn9ZH?si=bSPNFpz5TKuadPCYTmPeKw" 
+  },
+  { 
+    id: 12, 
+    title: "Mura - Murata", 
+    src: "/assets/releases/murata.jpg", 
+    stream: "https://open.spotify.com/album/79vNvcRr5wS1OD1jHTGT1A?si=SYOhyu1QQnGGZDRF7oNUdA" 
+  },
+  { 
     id: 11, 
     title: "Mura, Big Nyagz, Ayrosh - Balenciaga", 
     src: "/assets/releases/balenciaga.jpg", 

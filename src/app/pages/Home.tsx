@@ -40,6 +40,8 @@ const CustomNextArrow = (props: any) => {
 };
 
 const releases = [
+  { id: 13, title: "Mura - Ngithathiwe (Reworked)", src: "/assets/releases/ngithathiwe.jpg", link: "https://open.spotify.com/album/1EnaLjhxwGHmDDyNCnn9ZH?si=bSPNFpz5TKuadPCYTmPeKw" },
+  { id: 12, title: "Mura - Murata", src: "/assets/releases/murata.jpg", link: "https://open.spotify.com/album/79vNvcRr5wS1OD1jHTGT1A?si=SYOhyu1QQnGGZDRF7oNUdA" },
   { id: 11, title: "Mura, Big Nyagz, Ayrosh - Balenciaga", src: "/assets/releases/balenciaga.jpg", link: "#" },
   { id: 10, title: "Mura, DJayPaps, Hiribae - Saka Mali", src: "/assets/releases/saka-mali.jpg", link: "https://open.spotify.com/album/4G2ybqvYcxfzF9ZoqTTlQM?si=I8HEPZKUQ_SFsENjf2UgXA" },
   { id: 1, title: "Mura, Hiribae, Ghedi, Ayrosh - My Lover", src: "/assets/releases/my-lover.jpg", link: "https://orcd.co/my-lover-presave" },
@@ -339,8 +341,8 @@ export function Home() {
               <div className="flex flex-col md:flex-row">
                 <div className="md:w-[45%] relative aspect-square md:aspect-auto overflow-hidden block">
                   <iframe
-                    src="https://www.youtube.com/embed/C96afQY6Oc0?autoplay=0&list=RDC96afQY6Oc0"
-                    title="RADIO TOPKLASS #001"
+                    src="https://www.youtube.com/embed/vP0rHYgV_jE?autoplay=0"
+                    title="MURA | CBDEEP AFROHOUSE MIX"
                     className="absolute inset-0 w-full h-full border-0 grayscale hover:grayscale-0 transition-all duration-700 opacity-80 hover:opacity-100"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowFullScreen
@@ -355,13 +357,13 @@ export function Home() {
                   <div className="mb-6 overflow-hidden">
                     <span className="text-brand-mustard font-mono text-sm tracking-widest uppercase mb-3 block">Radio Topklass</span>
                     <a
-                      href="https://www.youtube.com/watch?v=C96afQY6Oc0&list=RDC96afQY6Oc0&start_radio=1"
+                      href="https://youtu.be/vP0rHYgV_jE"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="font-heading font-black text-white uppercase tracking-tighter leading-[0.92] group-hover:text-brand-mustard transition-colors block break-words"
                       style={{ fontSize: "clamp(1.6rem, 3.5vw, 3.5rem)" }}
                     >
-                      Radio Topklass 001 with Mura
+                      MURA | CBDEEP AFROHOUSE MIX
                     </a>
                   </div>
                   <p className="text-base md:text-lg text-white/70 font-sans mb-8 line-clamp-3">
@@ -370,7 +372,7 @@ export function Home() {
 
                   <div className="flex items-center gap-5 mt-auto">
                     <a
-                      href="https://www.youtube.com/watch?v=C96afQY6Oc0&list=RDC96afQY6Oc0&start_radio=1"
+                      href="https://youtu.be/vP0rHYgV_jE"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-16 h-16 rounded-full bg-brand-mustard text-brand-black flex items-center justify-center shadow-[0_0_20px_rgba(212,160,23,0.4)] group-hover:scale-110 transition-transform"
@@ -378,7 +380,7 @@ export function Home() {
                       <Play className="w-7 h-7 fill-current ml-1" />
                     </a>
                     <a
-                      href="https://www.youtube.com/watch?v=C96afQY6Oc0&list=RDC96afQY6Oc0&start_radio=1"
+                      href="https://youtu.be/vP0rHYgV_jE"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex flex-col hover:text-brand-mustard transition-colors"
@@ -386,7 +388,7 @@ export function Home() {
                       <span className="font-bold uppercase tracking-widest text-base text-white group-hover:text-brand-mustard transition-colors">
                         Listen Now
                       </span>
-                      <span className="text-white/50 text-sm font-sans">64 Minutes</span>
+                      <span className="text-white/50 text-sm font-sans">Afrohouse Mix</span>
                     </a>
                   </div>
                 </div>
