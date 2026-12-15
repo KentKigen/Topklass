@@ -162,7 +162,7 @@ export function Home() {
         </div>
       </section>
 
-      <section className="pt-10 pb-24 md:py-24 bg-gradient-to-b from-brand-green via-brand-green to-brand-green/90 relative z-10 border-b border-white/10 overflow-hidden">
+      <section className="pt-10 pb-24 md:py-24 bg-gradient-to-b from-brand-green/80 via-brand-green/35 to-transparent relative z-10 overflow-hidden">
         <div className="container mx-auto px-4">
           <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-4 md:mb-12">
             <div>

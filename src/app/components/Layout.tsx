@@ -1,4 +1,4 @@
-import { Outlet, Link, useLocation } from "react-router";
+import { Outlet, Link, useLocation, ScrollRestoration } from "react-router";
 import { useState, useEffect } from "react";
 import { Menu, X, Instagram, Twitter, Youtube, Music } from "lucide-react";
 import { Button } from "./ui/Button";
@@ -21,6 +21,7 @@ export function Layout() {
 
   return (
     <div className="flex flex-col min-h-screen bg-brand-black text-brand-white font-sans selection:bg-brand-mustard selection:text-brand-black">
+      <ScrollRestoration />
       {/* Top Navigation */}
       <header className="sticky top-0 z-50 w-full border-b border-brand-green/60 bg-brand-green/90 backdrop-blur-md premium-transition">
         <div className="container mx-auto px-4 h-16 md:h-20 flex items-center justify-between">

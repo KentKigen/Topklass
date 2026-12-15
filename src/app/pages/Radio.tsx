@@ -1,5 +1,24 @@
-import { Headphones, Radio as RadioIcon, Share2, Disc } from "lucide-react";
+import { useState } from "react";
+import { Headphones, Radio as RadioIcon, Share2, Disc, ListMusic, ChevronUp } from "lucide-react";
 import { Button } from "../components/ui/Button";
+
+const tracklist = [
+  "Mura, Stacy Kamatu, Kato Change - Mwanake",
+  "Mura, Tina Ardor, Ally Fresh, Watendawili - Run",
+  "Mura, Ywaya Tajiri - Wonder Woman",
+  "Mura, Nes Mburu, Bensoul - Rehe Mbeeca",
+  "Mura, Nes Mburu, Big Nyagz, Udulele - Kata",
+  "Mura, Big Nyagz, Coster Ojwang, Yah Listen - Rejea (Maya & Teqnosoul Remix)",
+  "Big Nyagz, Mura, Ayrosh - Balenciaga",
+  "Ghedi, Mura, Hiribae, Paps Okwach - Masaa",
+  "E-sir, Nameless - Boomba Train (Rembo & Aare Flip)",
+  "Tina Ardor, Mura - Ndeto",
+  "Mura, Kava, Paps Okwach, Ally Fresh, Hiribae, Braines - Tamani",
+  "Mura, Hiribae, Ghedi, Ayrosh - My Lover",
+  "Ally Fresh, Mura, Mutoriah - Heri Wewe",
+  "Mura, Elsy Wameyo - Chance",
+  "Ally Fresh, Mura, Tina Ardor - Sumbua",
+];
 
 const episodes = [
   { id: 5, title: "Radio Topklass 005 with Mura", guest: "Mura", duration: "120 min" },
@@ -21,6 +40,8 @@ const YoutubeIcon = ({ className }: { className?: string }) => (
 );
 
 export function Radio() {
+  const [showTracklist, setShowTracklist] = useState(false);
+
   return (
     <div className="min-h-screen bg-gradient-to-b from-brand-black via-brand-green/10 to-brand-black">
       <div className="text-white bg-gradient-to-r from-brand-green to-brand-black border-b border-brand-green/50 py-8 md:py-12">
@@ -64,8 +85,22 @@ export function Radio() {
                   <span className="w-2 h-2 rounded-full bg-brand-mustard animate-pulse shadow-[0_0_5px_#D4A017]" /> Live Now
                 </span>
                 <div className="flex items-center gap-3">
-                  <Button variant="outline" size="sm" className="h-9 px-4 rounded-full border-white/20 text-white hover:bg-white/10 hover:border-white/40 text-[10px] md:text-xs font-sans font-bold uppercase tracking-wider">
-                    View Tracklist
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    onClick={() => setShowTracklist((prev) => !prev)}
+                    aria-expanded={showTracklist}
+                    className="h-9 px-4 rounded-full border-white/20 text-white hover:bg-white/10 hover:border-white/40 text-[10px] md:text-xs font-sans font-bold uppercase tracking-wider gap-1.5"
+                  >
+                    {showTracklist ? (
+                      <>
+                        <ChevronUp className="w-3.5 h-3.5" /> Hide Tracklist
+                      </>
+                    ) : (
+                      <>
+                        <ListMusic className="w-3.5 h-3.5" /> View Tracklist
+                      </>
+                    )}
                   </Button>
                   <button className="touch-target flex items-center justify-center gap-2 px-4 py-2 border border-white/10 hover:border-white/30 text-white/80 hover:text-white rounded-full text-[10px] md:text-xs font-sans font-bold transition-all uppercase tracking-wider bg-white/5" aria-label="Share">
                     <Share2 className="w-4.5 h-4.5" /> Share
@@ -79,6 +114,27 @@ export function Radio() {
               <p className="text-sm md:text-base text-white/70 font-sans leading-relaxed max-w-3xl">
                 Mura takes us on a journey through some of the best Afrohouse & 3-Step jams from the continent to the world.
               </p>
+
+              {showTracklist && (
+                <div className="mt-6 pt-6 border-t border-white/10">
+                  <h3 className="text-xs font-mono uppercase tracking-widest text-brand-mustard mb-4 flex items-center gap-2">
+                    <ListMusic className="w-4 h-4" /> Tracklist ({tracklist.length} Tracks)
+                  </h3>
+                  <ol className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2.5">
+                    {tracklist.map((track, index) => (
+                      <li
+                        key={index}
+                        className="flex items-baseline gap-3 text-xs md:text-sm text-white/80 font-sans py-1.5 border-b border-white/5"
+                      >
+                        <span className="font-mono text-brand-mustard/80 text-xs w-5 shrink-0">
+                          {String(index + 1).padStart(2, "0")}
+                        </span>
+                        <span className="leading-snug">{track}</span>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              )}
             </div>
           </div>
 
