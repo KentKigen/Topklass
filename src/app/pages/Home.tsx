@@ -32,6 +32,23 @@ const releases = [
 
 
 export function Home() {
+  const sliderRef = useRef<Slider>(null);
+  const lastWheelTime = useRef(0);
+
+  const handleCarouselWheel = (e: React.WheelEvent<HTMLDivElement>) => {
+    if (Math.abs(e.deltaX) > Math.abs(e.deltaY) && Math.abs(e.deltaX) > 10) {
+      e.preventDefault();
+      const now = Date.now();
+      if (now - lastWheelTime.current < 250) return;
+      lastWheelTime.current = now;
+      if (e.deltaX > 0) {
+        sliderRef.current?.slickNext();
+      } else {
+        sliderRef.current?.slickPrev();
+      }
+    }
+  };
+
   const slickSettingsDesktop = {
     dots: false,
     infinite: true,
@@ -176,8 +193,11 @@ export function Home() {
           </div>
 
           {/* ── Desktop: react-slick slider ── */}
-          <div className="hidden md:block -mx-4 cursor-grab active:cursor-grabbing">
-            <Slider {...slickSettingsDesktop}>
+          <div
+            className="hidden md:block -mx-4 cursor-grab active:cursor-grabbing"
+            onWheel={handleCarouselWheel}
+          >
+            <Slider ref={sliderRef} {...slickSettingsDesktop}>
               {releases.map(item => (
                 <div key={item.id} className="px-4 outline-none">
                   <a href={item.link} target="_blank" rel="noreferrer" className="group block outline-none">
