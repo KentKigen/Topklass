@@ -5,6 +5,11 @@ import { Button } from "../components/ui/Button";
 
 const products = [
   { id: 1, name: "Murastar Tee", price: "$45", category: "Apparel", src: "/assets/murastar-tee.jpg" },
+  { id: 2, name: "Mura - Ngithathiwe (Reworked)", price: "Stream / Buy", category: "Music", src: "/assets/releases/ngithathiwe.jpg", stream: "https://open.spotify.com/album/1EnaLjhxwGHmDDyNCnn9ZH?si=bSPNFpz5TKuadPCYTmPeKw", bandcamp: "https://topklasssounds.bandcamp.com/" },
+  { id: 3, name: "Mura - Murata", price: "Stream / Buy", category: "Music", src: "/assets/releases/murata.jpg", stream: "https://open.spotify.com/album/79vNvcRr5wS1OD1jHTGT1A?si=SYOhyu1QQnGGZDRF7oNUdA", bandcamp: "https://topklasssounds.bandcamp.com/" },
+  { id: 4, name: "Mura, Big Nyagz, Ayrosh - Balenciaga", price: "Stream / Buy", category: "Music", src: "/assets/releases/balenciaga.jpg", stream: "#", bandcamp: "https://topklasssounds.bandcamp.com/" },
+  { id: 5, name: "Mura, DJayPaps, Hiribae - Saka Mali", price: "Stream / Buy", category: "Music", src: "/assets/releases/saka-mali.jpg", stream: "https://open.spotify.com/album/4G2ybqvYcxfzF9ZoqTTlQM?si=I8HEPZKUQ_SFsENjf2UgXA", bandcamp: "https://topklasssounds.bandcamp.com/" },
+  { id: 14, name: "Mura, Hiribae, Ghedi, Ayrosh - My Lover", price: "Stream / Buy", category: "Music", src: "/assets/releases/my-lover.jpg", stream: "https://orcd.co/my-lover-presave", bandcamp: "https://topklasssounds.bandcamp.com/" },
   { id: 6, name: "Mura, Sjef Rolet, Zaituni - Sema", price: "Stream / Buy", category: "Music", src: "/assets/releases/sema.jpg", stream: "https://orcd.co/sema_djmura", bandcamp: "https://topklasssounds.bandcamp.com/" },
   { id: 7, name: "Mura, Dj Fita, N’Jiru - Kazi", price: "Stream / Buy", category: "Music", src: "/assets/releases/kazi.jpg", stream: "https://orcd.co/7aovpak", bandcamp: "https://topklasssounds.bandcamp.com/" },
   { id: 8, name: "Mura, Saint Evo, Labdi - Awuoro", price: "Stream / Buy", category: "Music", src: "/assets/releases/awuoro.jpg", stream: "https://orcd.co/775ryej", bandcamp: "https://topklasssounds.bandcamp.com/" },
